@@ -1,0 +1,17 @@
+# Build output
+/switchyard
+*.exe
+*.test
+*.out
+
+# Local flag data (runtime state, not source)
+switchyard.json
+*.json.tmp
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local build cache / scratch
+.tmp/
